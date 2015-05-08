@@ -1,3 +1,3 @@
 Welcome to the react-manager wiki!
 
-[REST API]
+[[REST API|rest-api]]
